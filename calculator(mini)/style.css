@@ -1,0 +1,49 @@
+body {
+    background-color: grey;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#container {
+    background-color: white;
+    height: 500px;
+    width: 300px;
+
+}
+
+#calScreen {
+    height: 70px;
+    width: 95%;
+    margin-top: 2px;
+    margin-left: 3px;
+    font-size: 2rem;
+    background-color: black;
+    color: white;
+}
+
+#calBtns {
+    /* border: 1px solid black; */
+    border-radius: 5px;
+    margin: 5px;
+    height: 400px;
+    padding: 2px;
+}
+
+button {
+    border-radius: 20%;
+    height: 60px;
+    width: 60px;
+    background-color: green;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: yellow;
+    opacity: 2 0%;
+}

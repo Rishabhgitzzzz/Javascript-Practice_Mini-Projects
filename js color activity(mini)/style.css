@@ -1,0 +1,26 @@
+h1 {
+    text-align: center;
+}
+
+#btn {
+    display: flex;
+    justify-content: center;
+    margin: 20px 20px;
+}
+
+#outerbox {
+    display: flex;
+    justify-content: center;
+}
+
+#box {
+    border: 1px solid black;
+    height: 200px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+p {
+    color: white;
+}
